@@ -1,5 +1,3 @@
-# 👋 Hi, I'm Mallory
-
 🎓 Master's student in Computer Science (Software Engineering)  
 🏁 Passionate about software development & motorsports
 
