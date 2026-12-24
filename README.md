@@ -3,7 +3,7 @@
 🎓 Master's student in Computer Science (Software Engineering)  
 🏁 Passionate about software development & motorsports
 
-I’m a 22-year-old software engineering student with a strong competitive mindset and a constant drive to learn and improve.  
+I’m a 23-year-old software engineering student with a strong competitive mindset and a constant drive to learn and improve.  
 I enjoy building practical tools, especially when they combine real-world impact with technology.
 
 ---
